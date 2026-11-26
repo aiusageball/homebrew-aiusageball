@@ -13,6 +13,6 @@ brew install --cask ai-usage-ball
 Requires macOS 12+ (Monterey) on Apple Silicon.
 
 Source / releases: https://github.com/aiusageball/ai-usage-ball  
-Site: https://aiusageball.com
+Site: https://aiusageball.com/?ref=gh-tap
 
 License of the app is PolyForm Noncommercial 1.0.0 (not MIT).
