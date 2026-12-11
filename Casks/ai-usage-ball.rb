@@ -1,6 +1,6 @@
 cask "ai-usage-ball" do
-  version "0.3.12"
-  sha256 "dcc786fc304ee236dcfe34c6d3013de819cba1502b347b7e2bac87b9b0d8fb00"
+  version "0.3.13"
+  sha256 "0b749e40596274b61802a23415833f412143325b8445de700ca498585263561a"
 
   url "https://github.com/aiusageball/ai-usage-ball/releases/download/v#{version}/AI-Usage-Ball.dmg",
       verified: "github.com/aiusageball/ai-usage-ball/"
